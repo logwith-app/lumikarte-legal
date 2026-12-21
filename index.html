@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>重ねカルテ / LumiKarte — サポート・法務情報</title>
+  <style>
+  :root {
+    color-scheme: light dark;
+    --bg: #faf7f5;
+    --surface: #ffffff;
+    --border: #e8dfd9;
+    --text: #26211e;
+    --muted: #6b5e57;
+    --accent: #8f5d52;
+    --accent-bg: #f6ebe7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141212;
+      --surface: #1e1b1b;
+      --border: #332d2b;
+      --text: #f5efec;
+      --muted: #b8aba4;
+      --accent: #dba396;
+      --accent-bg: #2d211f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Segoe UI", sans-serif;
+    line-height: 1.75;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  header { margin-bottom: 20px; }
+  nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .nav-link {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .nav-link.active {
+    border-color: var(--accent);
+    background: var(--accent-bg);
+    color: var(--accent);
+  }
+  h1 { margin: 0 0 10px; font-size: 24px; line-height: 1.35; }
+  .meta {
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+  .meta a, footer a, .doc-link { color: var(--accent); }
+  .card {
+    margin-top: 14px;
+    padding: 18px 20px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+  }
+  .card h2 { margin: 0 0 8px; font-size: 16.5px; line-height: 1.45; }
+  .card p { margin: 0 0 10px; font-size: 14.5px; color: var(--muted); }
+  .card p:last-child { margin-bottom: 0; }
+  .link-list { display: grid; gap: 12px; margin-top: 16px; }
+  .doc-card {
+    display: block;
+    padding: 16px 18px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    text-decoration: none;
+    color: var(--text);
+  }
+  .doc-card strong { display: block; font-size: 17px; color: var(--accent); margin-bottom: 4px; }
+  .doc-card span { font-size: 14px; color: var(--muted); }
+  footer { margin-top: 28px; text-align: center; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <nav>
+        <a class="nav-link active" href="./index.html">サポート / Support</a>
+        <a class="nav-link" href="./terms.html">利用規約 / Terms</a>
+        <a class="nav-link" href="./privacy.html">プライバシーポリシー / Privacy</a>
+      </nav>
+      <h1>重ねカルテ / LumiKarte サポート・法務情報</h1>
+      <div class="meta">
+        アプリ名：重ねカルテ（英語名：LumiKarte）<br />
+        施行・最終改定日：2026年12月21日 ／ 版：2026-12-21-v1<br />
+        提供者：LumiKarte 運営者 ／ お問い合わせ：<a href="mailto:logwith27@gmail.com">logwith27@gmail.com</a>
+      </div>
+    </header>
+
+    <div class="link-list">
+      <a class="doc-card" href="./terms.html">
+        <strong>利用規約 / Terms of Use (EULA)</strong>
+        <span>本アプリの利用条件、非医療サロン業務用途、LumiKarte PRO（年額・月額・買い切り）の課金・解約条件および解約後のデータ書き出し保証を確認できます。</span>
+      </a>
+      <a class="doc-card" href="./privacy.html">
+        <strong>プライバシーポリシー / Privacy Policy</strong>
+        <span>完全端末内保管（外部サーバー送信ゼロ）、Apple Vision によるオンデバイス目元位置合わせ・背景ぼかし処理、データの削除・バックアップ仕様について説明しています。</span>
+      </a>
+    </div>
+
+    <section class="card">
+      <h2>よくある質問（FAQ）</h2>
+      <p><strong>Q. 顧客カルテや撮影した施術写真は外部サーバーへ送信されますか？</strong><br />
+      いいえ。本アプリはログイン不要で動作し、顧客名・施術レシピ・同意サイン・写真はすべてお使いの iPhone 端末内にのみ保存されます。運営者のサーバーへ顧客データが送信されることは一切ありません。</p>
+      <p><strong>Q. 無料プランやサブスクリプション解約後でも、登録したデータを取り出せますか？</strong><br />
+      はい。既存カルテの閲覧、全顧客データ CSV＋顧客別写真フォルダ ZIP の一括エクスポート、および機種変更用の暗号化バックアップ（.lkbackup）機能は、無料プランや解約後でも常時制限なくご利用いただけます。</p>
+      <p><strong>Q. LumiKarte PRO の料金・購入復元・解約方法を教えてください</strong><br />
+      LumiKarte PRO は年額プラン（¥5,800/年・初回対象者14日間無料トライアル付）、月額プラン（¥780/月）、買い切り Lifetime PRO（¥14,800・1回払い）から選べます。機種変更時はアプリ内の「設定」&gt;「購入を復元する」から復元できます。定期購読の解約・管理は iPhone の「設定」&gt;「Apple Account」&gt;「サブスクリプション」からいつでも行えます。</p>
+      <p><strong>Q. Does LumiKarte upload client photos or facial data to the cloud?</strong><br />
+      No. All client records, formulas, consent signatures, and photos stay locally on your iPhone. Apple Vision eye-bar alignment and background blur run 100% on-device in memory without storing or transmitting biometric identifiers.</p>
+    </section>
+
+    <section class="card">
+      <h2>お問い合わせ / Contact Support</h2>
+      <p>不具合のご報告・ご要望・課金に関するお問い合わせは、以下のメールアドレスまでご連絡ください。</p>
+      <p>メール / Email：<a class="doc-link" href="mailto:logwith27@gmail.com">logwith27@gmail.com</a></p>
+      <p>※ お問い合わせの際は、お使いの機種名・iOS バージョン・アプリバージョン・症状をご記載いただくと確認がスムーズです。</p>
+    </section>
+
+    <footer>
+      &copy; 2026 LumiKarte ・ <a href="mailto:logwith27@gmail.com">logwith27@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
