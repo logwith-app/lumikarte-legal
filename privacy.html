@@ -78,7 +78,7 @@
 
     <section class="card">
       <h1>プライバシーポリシー — 重ねカルテ / LumiKarte</h1>
-      <p>最終改定日：2026年12月21日</p>
+      <p>最終改定日：2026年12月24日</p>
 
       <h2>1. 外部送信ゼロ・完全端末内処理</h2>
       <p>「重ねカルテ / LumiKarte」（以下「本アプリ」）はアカウント登録を必要とせず、広告SDKや外部解析（トラッキング）SDKを一切含みません。登録された顧客名、施術メモ、同意サイン、および写真を運営者または第三者のサーバーへ送信・収集・販売することは一切ありません。</p>
@@ -86,7 +86,8 @@
       <h2>2. カメラ・写真・顔特徴点処理（Apple Vision）について</h2>
       <ul>
         <li>カメラおよび写真ライブラリへのアクセス権限は、利用者が施術写真を撮影・取込・保存する目的にのみ使用されます。</li>
-        <li>目隠しバーの自動位置合わせおよび背景ぼかし処理には、iOS標準のオンデバイスフレームワーク（Apple Vision）を使用します。検出された目元座標や人物領域マスクはその場の画像描画にのみ端末メモリ上で一時利用され、顔認証データ（生体識別子）として保存されたり外部へ送信されたりすることはありません。</li>
+        <li>目隠しマスク（モザイク・ぼかし・バー・スタンプ等）の自動位置合わせおよび背景ぼかし処理には、iOS標準のオンデバイスフレームワーク（Apple Vision）を使用します（本アプリに生成AIや顔・体型の変形機能は一切含まれていません）。</li>
+        <li>①検出された目元・顔領域座標および人物領域マスクはその場の位置合わせ描画にのみ端末メモリ上で一時処理され、本人特定や生体認証には一切使用しません。②写真ファイルとは別に顔特徴点座標や生体識別データをデータベース等へ永続保存することはありません（保存されるのは利用者が配置・調整した目隠し枠の相対比率のみです）。③外部サーバーへの送信および第三者への共有・提供は一切行いません。</li>
       </ul>
 
       <h2>3. モーションセンサー・課金情報の扱い</h2>
@@ -108,7 +109,7 @@
 
     <section class="card" lang="en">
       <h1>Privacy Policy — LumiKarte</h1>
-      <p>Last Updated: December 21, 2026</p>
+      <p>Last Updated: December 24, 2026</p>
 
       <h2>1. 100% On-Device Storage · Zero Data Collection</h2>
       <p>LumiKarte requires no user account and includes zero advertising or third-party analytics/tracking SDKs. Client names, formulas, consent signatures, and treatment photos never leave your device unless you explicitly export or share a file.</p>
@@ -116,7 +117,8 @@
       <h2>2. Camera, Photos &amp; On-Device Apple Vision Processing</h2>
       <ul>
         <li>Camera and Photo Library permissions are used solely to capture, import, and export client comparison images and videos at your direction.</li>
-        <li>Automated eye-bar positioning and background blur execute entirely on-device using Apple Vision APIs. Facial landmark coordinates are used transiently in device memory strictly to position privacy masks; no biometric identifiers are stored, profiled, or transmitted externally.</li>
+        <li>Automated privacy mask positioning (mosaic, blur, bars, stamps) and background blur execute entirely on-device using standard Apple Vision APIs. The App contains no generative AI and no face or body reshaping tools.</li>
+        <li>(1) Facial landmark and face-region coordinates are processed transiently in device memory strictly to position privacy masks and are never used for identity recognition or biometric authentication. (2) Facial landmark coordinates and biometric data are never persisted separately from photos (only the user-adjustable relative mask box is saved). (3) No facial data or photos are ever transmitted to external servers or shared with third parties.</li>
       </ul>
 
       <h2>3. Motion Sensor &amp; StoreKit Billing</h2>
